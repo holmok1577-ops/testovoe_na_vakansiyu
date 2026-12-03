@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Сравнение текущего каталога и прайса поставщика ООО ПБМ">
+  <title>ПБМ · Сверка прайса</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero__inner">
+      <p class="eyebrow">ООО «ПБМ» · тестовое задание</p>
+      <h1>Сверка каталога<br><span>без ручной рутины</span></h1>
+      <p class="lead">Загрузите два CSV — расчёт выполняется только в браузере. Данные никуда не отправляются.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="panel inputs" aria-labelledby="input-title">
+      <div class="section-heading">
+        <div><p class="step">01 · Входные данные</p><h2 id="input-title">CSV-файлы</h2></div>
+        <button id="example" class="button button--ghost" type="button">Вернуть пример</button>
+      </div>
+      <div class="input-grid">
+        <label class="file-card">
+          <span class="file-card__title">Текущий каталог</span>
+          <span class="file-card__hint">артикул; цена/шт.; остаток/шт.</span>
+          <input id="current-file" type="file" accept=".csv,text/csv">
+          <span class="file-button">Выбрать CSV</span>
+          <span id="current-name" class="file-name">Загружен пример</span>
+        </label>
+        <label class="file-card">
+          <span class="file-card__title">Новый прайс</span>
+          <span class="file-card__hint">артикул; название; цена уп.; шт./уп.; остаток уп.</span>
+          <input id="supplier-file" type="file" accept=".csv,text/csv">
+          <span class="file-button">Выбрать CSV</span>
+          <span id="supplier-name" class="file-name">Загружен пример</span>
+        </label>
+      </div>
+      <div id="message" class="message" role="alert" hidden></div>
+      <button id="run" class="button button--primary" type="button">Сравнить данные <span>→</span></button>
+    </section>
+
+    <section id="output" class="output" aria-live="polite" hidden>
+      <div class="section-heading result-heading">
+        <div><p class="step">02 · Результат</p><h2>Сводка проверки</h2></div>
+        <button id="download" class="button button--dark" type="button">Скачать JSON</button>
+      </div>
+      <div id="summary" class="summary"></div>
+      <div id="sections" class="sections"></div>
+    </section>
+  </main>
+
+  <footer><span>PBM Price Comparator</span><span>Код и тесты доступны в GitHub</span></footer>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

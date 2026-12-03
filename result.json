@@ -1,0 +1,217 @@
+{
+  "generatedAt": "2026-12-03T17:43:13.260Z",
+  "summary": {
+    "new": 1,
+    "changed": 3,
+    "unchanged": 1,
+    "missingInSupplier": 0,
+    "review": 3,
+    "unavailable": 1,
+    "identicalDuplicatesIgnored": 1
+  },
+  "newItems": [
+    {
+      "sku": "PBM-810",
+      "name": "Грипсы",
+      "old": null,
+      "new": {
+        "unitPrice": 1790,
+        "unitStock": 4
+      },
+      "publishable": true,
+      "sources": [
+        {
+          "source": "supplier",
+          "line": 9,
+          "raw": "PBM-810;Грипсы;1790;1;4"
+        }
+      ]
+    }
+  ],
+  "changed": [
+    {
+      "sku": "PBM-101",
+      "name": "Свеча",
+      "old": {
+        "unitPrice": 240,
+        "unitStock": 6
+      },
+      "new": {
+        "unitPrice": 260,
+        "unitStock": 9
+      },
+      "publishable": true,
+      "sources": [
+        {
+          "source": "current",
+          "line": 2,
+          "raw": "PBM-101;240;6"
+        },
+        {
+          "source": "supplier",
+          "line": 2,
+          "raw": "pbm-101 ;Свеча;260;1;9"
+        },
+        {
+          "source": "supplier",
+          "line": 11,
+          "raw": "PBM-101;Свеча;260;1;9"
+        }
+      ],
+      "priceChanged": true,
+      "stockChanged": true
+    },
+    {
+      "sku": "PBM-205",
+      "name": "Трос",
+      "old": {
+        "unitPrice": 220,
+        "unitStock": 2
+      },
+      "new": {
+        "unitPrice": 240,
+        "unitStock": 20
+      },
+      "publishable": true,
+      "sources": [
+        {
+          "source": "current",
+          "line": 3,
+          "raw": "PBM-205;220;2"
+        },
+        {
+          "source": "supplier",
+          "line": 3,
+          "raw": "PBM-205;Трос;2400;10;2"
+        }
+      ],
+      "priceChanged": true,
+      "stockChanged": true
+    },
+    {
+      "sku": "PBM-410",
+      "name": "Колодки",
+      "old": {
+        "unitPrice": 900,
+        "unitStock": 3
+      },
+      "new": {
+        "unitPrice": 900,
+        "unitStock": 0
+      },
+      "publishable": false,
+      "sources": [
+        {
+          "source": "current",
+          "line": 5,
+          "raw": "PBM-410;900;3"
+        },
+        {
+          "source": "supplier",
+          "line": 6,
+          "raw": "PBM-410;Колодки;900;1;0"
+        }
+      ],
+      "priceChanged": false,
+      "stockChanged": true
+    }
+  ],
+  "unchanged": [
+    {
+      "sku": "PBM-700",
+      "name": "Фильтр",
+      "old": {
+        "unitPrice": 600,
+        "unitStock": 8
+      },
+      "new": {
+        "unitPrice": 600,
+        "unitStock": 8
+      },
+      "publishable": true,
+      "sources": [
+        {
+          "source": "current",
+          "line": 7,
+          "raw": "PBM-700;600;8"
+        },
+        {
+          "source": "supplier",
+          "line": 8,
+          "raw": "PBM-700;Фильтр;600;1;8"
+        }
+      ],
+      "priceChanged": false,
+      "stockChanged": false
+    }
+  ],
+  "missingInSupplier": [],
+  "review": [
+    {
+      "type": "conflicting_duplicate",
+      "sku": "PBM-310",
+      "reasons": [
+        "один артикул имеет разные значения — требуется ручная проверка"
+      ],
+      "sources": [
+        {
+          "source": "supplier",
+          "line": 4,
+          "raw": "PBM-310;Цепь;1100;1;5"
+        },
+        {
+          "source": "supplier",
+          "line": 5,
+          "raw": "PBM-310;Цепь;1180;1;5"
+        }
+      ]
+    },
+    {
+      "type": "validation_error",
+      "sku": "PBM-520",
+      "reasons": [
+        "пустое поле «цена упаковки»"
+      ],
+      "sources": [
+        {
+          "source": "supplier",
+          "line": 7,
+          "raw": "PBM-520;Звезда;;1;3"
+        }
+      ]
+    },
+    {
+      "type": "validation_error",
+      "sku": "PBM-820",
+      "reasons": [
+        "«штук в упаковке» должно быть больше 0"
+      ],
+      "sources": [
+        {
+          "source": "supplier",
+          "line": 10,
+          "raw": "PBM-820;Рычаг;300;0;3"
+        }
+      ]
+    }
+  ],
+  "identicalDuplicatesIgnored": [
+    {
+      "sku": "PBM-101",
+      "source": "supplier",
+      "ignored": 1,
+      "sources": [
+        {
+          "source": "supplier",
+          "line": 2,
+          "raw": "pbm-101 ;Свеча;260;1;9"
+        },
+        {
+          "source": "supplier",
+          "line": 11,
+          "raw": "PBM-101;Свеча;260;1;9"
+        }
+      ]
+    }
+  ]
+}
