@@ -36,6 +36,16 @@ node src/cli.js путь/current.csv путь/supplier.csv путь/result.json
 
 Можно также открыть опубликованную GitHub Pages-версию, выбрать два CSV и получить таблицы и JSON без установки Node.js.
 
+## Файлы для ручного тестирования
+
+Для проверки приложения без подготовки собственных данных можно скачать **готовые тестовые CSV-файлы** из папки [`data/manual-tests`](./data/manual-tests). Каждый сценарий состоит из двух файлов: `current` нужно загрузить в поле **«Текущий каталог»**, а `supplier` — в поле **«Новый прайс»** на [рабочей странице приложения](https://holmok1577-ops.github.io/testovoe_na_vakansiyu/), после чего нажать **«Сравнить данные»**.
+
+- [Пара 1 — смешанные сценарии](./data/manual-tests/case-01-mixed-current.csv) + [прайс поставщика](./data/manual-tests/case-01-mixed-supplier.csv);
+- [Пара 2 — корректные данные без заголовков](./data/manual-tests/case-02-clean-current.csv) + [прайс поставщика](./data/manual-tests/case-02-clean-supplier.csv);
+- [Пара 3 — ошибки и конфликтующие дубли](./data/manual-tests/case-03-errors-current.csv) + [прайс поставщика](./data/manual-tests/case-03-errors-supplier.csv).
+
+Назначение каждого набора и ожидаемые результаты описаны в [инструкции по ручному тестированию](./data/manual-tests/README.md).
+
 ## Формат входных файлов
 
 Разделитель — точка с запятой. Заголовок необязателен. Поддерживаются UTF-8 BOM, CRLF, CSV-кавычки и десятичная запятая.
